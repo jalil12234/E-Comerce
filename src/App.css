@@ -1,0 +1,7 @@
+.navbar-divider {
+  border: none;
+  height: 1px;
+  background-color: #e0e0e0;; /* black line */
+  margin: 0; /* remove default margin */
+  width: 100%; /* full width */
+}

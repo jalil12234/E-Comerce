@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.checkout-container {
+  width: 90%;
+  margin: 20px 135px;
+ font-family: 'Poppins',sans-serif;
+  color: #333;
+}
+
+.breadcrumb {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.breadcrumb span {
+  font-weight: bold;
+  color: black;
+}
+
+.checkout-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.billing-details {
+  flex: 2;
+}
+
+.billing-details h2 {
+  margin-bottom: 20px;
+}
+
+.billing-details form {
+  display: flex;
+  flex-direction: column;
+}
+
+.billing-details label {
+  font-size: 14px;
+  margin: 10px 0 5px;
+}
+
+.billing-details input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.checkbox input {
+  margin-right: 8px;
+}
+
+.order-summary {
+  flex: 1;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.order-item img {
+  width: 50px;
+  margin-right: 10px;
+}
+
+.order-item span {
+  flex: 1;
+}
+
+.price {
+  font-weight: bold;
+}
+
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+}
+
+.total {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.payment-methods {
+  margin: 20px 0;
+  display: flex;
+  justify-content: space-between; /* pushes items apart */
+  align-items: flex-start;
+}
+
+.payment-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.payment-methods label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.cards img {
+  width: 40px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.coupon {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.coupon input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px 0 0 4px;
+}
+
+.apply-btn {
+  padding: 10px 15px;
+  border: none;
+  background-color: #d9534f;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+}
+
+.place-order {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background-color: #d9534f;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}

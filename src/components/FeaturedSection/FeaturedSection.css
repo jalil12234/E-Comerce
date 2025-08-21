@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.featured-container {
+  width: 90%;
+  height: 768px;
+  margin: 40px 100px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.today {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.today p {
+  font-size: 16px;
+  color: #DB4444;
+}
+
+.sub-heading {
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.content-row {
+  display: flex;
+  gap: 30px;
+}
+
+.left-column,
+.right-column {
+  height: 600px;
+}
+
+.left-column {
+  width: 770px;
+}
+
+.right-column {
+  width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.background-card {
+  width: 100%;
+  height: 100%;
+  background-image: url('/public/Frame 684.png');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.top-block,
+.small-block {
+  position: relative;
+  width: 100%;
+  height: 284px;
+}
+
+.small-block {
+  width: 470px;
+}
+
+.top-block img,
+.small-block img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bottom-blocks {
+  display: flex;
+  gap: 30px;
+}
+
+/* Shared overlay styles */
+.overlay-text,
+.overlay-text2,
+.overlay-text3 {
+  position: absolute;
+  left: 10px;
+  color: white;
+  font-size: 24px;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.overlay-text {
+  bottom: 90px;
+  font-weight: 400;
+}
+
+.overlay-text2 {
+  bottom: 110px;
+  font-weight: 500;
+}
+
+.overlay-text3 {
+  bottom: 60px;
+  font-weight: 400;
+}
+
+/* Shared text styles */
+.text,
+.text2,
+.text3,
+.desc,
+.desc2,
+.desc3 {
+  position: absolute;
+  left: 20px;
+  padding-top: 10px;
+  font-size: 14px;
+  font-weight: 300;
+  color: #fff;
+}
+
+.text { bottom: 40px; }
+.desc { bottom: 10px; text-decoration: underline; }
+
+.text2 { bottom: 60px; }
+.desc2 { bottom: 20px; text-decoration: underline; }
+
+.text3 { bottom: 40px; }
+.desc3 { bottom: 10px; text-decoration: underline; }
+
+/* Responsive Styles */
+
+
+/* Responsive Fixes */
+
+@media (max-width: 1200px) {
+  .featured-container {
+    margin: 40px auto;
+    padding: 20px;
+    height: auto; /* allow height to adapt */
+  }
+
+  .content-row {
+    flex-wrap: wrap;
+  }
+
+  .left-column,
+  .right-column {
+    width: 100%;
+    height: auto;
+  }
+
+  .bottom-blocks {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .small-block,
+  .top-block {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .featured-container {
+    height: auto;
+  }
+
+  .content-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .left-column,
+  .right-column {
+    width: 100%;
+    height: auto;
+  }
+
+  .background-card {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #000;
+  }
+
+  .small-block,
+  .top-block {
+    width: 100%;
+    height: auto;
+  }
+
+  .overlay-text,
+  .overlay-text2,
+  .overlay-text3 {
+    font-size: 20px;
+    bottom: 60px;
+  }
+
+  .text,
+  .text2,
+  .text3 {
+    font-size: 13px;
+    bottom: 30px;
+  }
+
+  .desc,
+  .desc2,
+  .desc3 {
+    font-size: 13px;
+    bottom: 10px;
+  }
+
+  .sub-heading {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sub-heading {
+    font-size: 24px;
+  }
+
+  .today {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .overlay-text,
+  .overlay-text2,
+  .overlay-text3 {
+    font-size: 18px;
+    bottom: 50px;
+  }
+
+  .text,
+  .text2,
+  .text3 {
+    font-size: 12px;
+    bottom: 25px;
+  }
+
+  .desc,
+  .desc2,
+  .desc3 {
+    font-size: 12px;
+    bottom: 8px;
+  }
+}

@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.product-section {
+  width: calc(100% - 200px); /* 100px margin on left and right */
+  margin: 40px 100px;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+ .product-section h2{
+  font-size: 36px;
+  font-weight: 500;
+ }
+.slider-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.arrow-btn {
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.product-slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+
+  /* Hide scrollbars */
+  scrollbar-width: none; /* Firefox */
+}
+
+.product-slider::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.product-card {
+  min-width: 220px;
+  max-width: 220px;
+  flex: 0 0 auto;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  background: white;
+  text-align: center;
+}
+
+.product-card h3{
+  font-size: 12px;
+  font-weight: 300;
+  text-align: left;
+}
+
+.product-card p{
+  text-align: left;
+  color: #DB4444;
+  font-size: 12px;
+}
+.product-card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.heading-with-timer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 20px 0px;
+}
+
+.countdown {
+  text-align: right;
+  font-weight: bold;
+}
+
+.countdown .time-values {
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+.countdown .time-labels {
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  font-size: 12px;
+  color: #666;
+}
+
+.slider-controls .arrow-btn{
+  border-radius: 50%;
+  color: #000000;
+  border: none;
+  font-size: 20px;
+}
+.time-values span{
+  color:  #DB4444;
+}
+.product-card .price{
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.product-section .today{
+  display: flex;
+  flex-direction: row;
+    align-items: center;    
+
+  gap: 10px;
+}
+.product-section .today p{
+  font-size: 16px;
+  color: #DB4444;
+  
+}
+
+.productbtn{
+  width: 234px;
+  height: 56px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  margin-top: 20px;
+  background-color: #DB4444;
+  color: #fff;
+  border: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.productbtn:hover {
+  background-color: #c33232;
+}
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+
+.star {
+  color: #ffad33 !important;
+  font-size: 14px;
+}
+.star.inactive {
+  color: #ccc !important;
+}
+
+.rating-value {
+  font-size: 12px;
+  color: #555;
+}
+.product-image {
+  position: relative;
+}
+
+.image-icons {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.image-icons i {
+  background: transparent;
+  border: none;
+  padding: 6px;
+  border-radius: 50%;
+  font-size: 14px;
+  color: black;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.image-icons i:hover {
+  background: black;
+  color: white;
+}
+
+/* Tablet View (768px and below) */
+@media (max-width: 768px) {
+  .product-slider {
+    flex-wrap: wrap;
+    overflow-x: hidden;
+    justify-content: center;
+  }
+
+  .product-card {
+    flex: 1 1 calc(50% - 20px);
+    max-width: calc(50% - 20px);
+    margin-bottom: 20px;
+  }
+
+  .slider-controls {
+    display: none;
+  }
+
+  .heading-with-timer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .countdown {
+    text-align: left;
+  }
+}
+
+/* Mobile View (480px and below) */
+@media (max-width: 480px) {
+  .product-slider {
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+
+  .product-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .slider-controls {
+    display: none;
+  }
+
+  .heading-with-timer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .countdown {
+    text-align: left;
+  }
+
+  .product-section {
+    width: 100%;
+    margin: 20px 10px;
+    padding: 20px 10px;
+  }
+  .star {
+    font-size: 12px;
+  }
+
+  .rating-value {
+    font-size: 11px;
+  }
+}

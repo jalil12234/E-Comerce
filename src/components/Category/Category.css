@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.product-section {
+  width: calc(100% - 200px); 
+  margin: 40px 100px;
+  box-sizing: border-box;
+}
+
+.product-section h2 {
+  font-size: 36px;
+  font-weight: 500;
+}
+.slider-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.arrow-btn {
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 50%;
+  color: #000;
+  border: none;
+  font-size: 20px;
+}
+
+.product-slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+  scrollbar-width: none;
+}
+
+.product-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.product-card {
+  min-width: 220px;
+  max-width: 220px;
+  flex: 0 0 auto;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.product-section .today {
+  display: flex;
+  flex-direction: row;
+  align-items: center;    
+  gap: 10px;
+}
+
+.product-section .today p {
+  font-size: 16px;
+  color: #DB4444;
+}
+
+.product-section h2 {
+  font-size: 36px;
+  font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .product-slider {
+    flex-wrap: wrap;
+    overflow-x: hidden;
+    justify-content: center;
+  }
+
+  .product-card {
+    flex: 1 1 calc(50% - 20px);
+    max-width: calc(50% - 20px);
+    margin-bottom: 20px;
+  }
+
+  .slider-controls {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-slider {
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+
+  .product-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .slider-controls {
+    display: none;
+  }
+
+  .product-section {
+    width: 100%;
+    margin: 20px 10px;
+    padding: 20px 10px;
+  }
+}

@@ -1,0 +1,135 @@
+.slider-container {
+  width: 100%; /* allow it to take full width of parent */
+  height: 370px;
+  overflow: hidden;
+  position: relative;
+  background-color: #000000;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  box-sizing: border-box; /* include padding in total width */
+}
+
+
+.slide {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  transition: all 0.5s ease;
+}
+
+.slide-text {
+  flex: 1;
+  text-align: center;
+  padding-right: 20px;
+}
+
+.slide-text h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.slide-text p {
+  font-size: 16px;
+  color: #ffffff;
+}
+.slider img {
+  width: 100%;
+  height: 300px; /* You can change this to any height you want */
+  object-fit: cover; /* Ensures the image covers the area without stretching */
+  border-radius: 10px; /* Optional for rounded corners */
+}
+
+.slide-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.slide-image img {
+  max-height: 300px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.dots {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.dot {
+  display: inline-block;
+  height: 10px;
+  width: 10px;
+  background-color: #bbb;
+  border-radius: 50%;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.dot.active {
+  background-color: #DB4444;
+}
+@media (max-width: 1024px) {
+  .slider-container {
+    width: 90%;
+    height: auto;
+    padding: 15px;
+  }
+
+  .slide {
+    flex-direction: column; /* Stack text and image */
+    gap: 20px;
+    text-align: center;
+  }
+
+  .slide-text,
+  .slide-image {
+    flex: unset;
+    width: 100%;
+  }
+
+  .slide-text h2 {
+    font-size: 22px;
+  }
+
+  .slide-text p {
+    font-size: 14px;
+  }
+
+  .slide-image img {
+    width: 100%;
+    max-height: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .slider-container {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .slide-text h2 {
+    font-size: 20px;
+  }
+
+  .slide-text p {
+    font-size: 13px;
+  }
+
+  .slide-image img {
+    max-height: 200px;
+  }
+
+  .dot {
+    height: 8px;
+    width: 8px;
+    margin: 0 3px;
+  }
+}

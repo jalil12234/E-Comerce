@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.product-section {
+  width: calc(100% - 200px); 
+  margin: 40px 100px;
+  box-sizing: border-box;
+}
+
+.product-section .today {
+  display: flex;
+  flex-direction: row;
+  align-items: center;    
+  gap: 10px;
+}
+
+.product-section .today p {
+  font-size: 16px;
+  color: #DB4444;
+}
+
+.best-selling-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  margin-right: 20px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #000;
+  margin: 0;
+}
+
+.view-all-btn {
+  background-color: #DB4444;
+  border: 1px solid #DB4444;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.view-all-btn:hover {
+  background-color: #c33232;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  background-color: #fff;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 6px;
+  object-fit: contain;
+}
+
+.product-card h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 10px 0 6px;
+  color: #333;
+}
+
+.price-row {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.discounted {
+  color: #DB4444;
+  font-weight: 600;
+}
+
+.original {
+  color: #888;
+  text-decoration: line-through;
+}
+
+.rating {
+  margin-top: 6px;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+}
+
+.star {
+  color: #ccc;
+}
+
+.star.active {
+  color: #ffad33;
+}
+
+.rating-value {
+  font-size: 12px;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-section {
+    width: 100%;
+    margin: 20px 10px;
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}

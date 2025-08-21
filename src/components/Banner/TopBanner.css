@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.top-banner {
+  background-color: #000000;
+  color: #FAFAFA;
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  padding: 8px 16px;
+  box-sizing: border-box;
+}
+
+.banner-content {
+  width: 100%;
+  max-width: 1440px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+  padding: 0 20px;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+}
+
+.banner-content span {
+  font-size: 14px;
+  line-height: 1.4;
+  flex: 1 1 auto;
+}
+
+.language-select {
+  position: absolute;
+  right: 20px;
+  background-color: #000000;
+  color: #FAFAFA;
+  border: none;
+  padding: 4px 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ✅ Media Queries for responsiveness */
+@media screen and (max-width: 768px) {
+  .banner-content span {
+    font-size: 13px;
+    padding-right: 60px; /* so text doesn't clash with language dropdown */
+  }
+
+  .language-select {
+    font-size: 13px;
+    right: 10px;
+    padding: 4px 6px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .banner-content {
+    justify-content: flex-start;
+  }
+
+  .banner-content span {
+    font-size: 12px;
+    padding-right: 80px;
+    text-align: left;
+  }
+
+  .language-select {
+    top: 8px;
+    right: 10px;
+  }
+}
